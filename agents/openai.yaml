@@ -1,0 +1,4 @@
+interface:
+  display_name: "星河圣诞树 · 粒子礼物"
+  short_description: "从一个故事设计造型、镜头、光影和声音，制作可互动的粒子礼物"
+  default_prompt: "用 $starfall-tree 做一棵会化成两颗相遇的星星的圣诞树。"
