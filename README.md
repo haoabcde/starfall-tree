@@ -1,12 +1,16 @@
 # 送你一棵圣诞树 🎄
 
-拆开信封，等树顶的星星亮起来，再点一下树。
+轻触信封，跟着流星飞过冰湖。等音乐变成八音盒，点一下树，灯光会散成一片旋转的星河。
 
-<img src="preview/front.jpg" width="31%" alt="墨绿色信封与驯鹿火漆印"> <img src="preview/tree.jpg" width="31%" alt="湖边点亮的圣诞树"> <img src="preview/words.jpg" width="31%" alt="点树后星光拼出一起看雪吧">
+<img src="preview/front.jpg" width="31%" alt="墨绿色信封与驯鹿火漆印"> <img src="preview/tree.jpg" width="31%" alt="湖边点亮的圣诞树"> <img src="preview/galaxy.jpg" width="31%" alt="圣诞树展开成旋转的星河">
 
 **[下载圣诞贺卡](https://github.com/haoabcde/starfall-tree/releases/latest/download/christmas.html)**　·　[下载 Skill](https://github.com/haoabcde/starfall-tree/releases/latest/download/starfall-tree.zip)　·　[查看 SKILL.md](SKILL.md)
 
-成品里藏的是「一起看雪吧」。把下载的 HTML 文件用浏览器打开就能玩，动画、字体和八音盒都在文件里。如果聊天软件里点不动，先保存到设备，再用浏览器打开。
+根目录的 `index.html` 和上面的成品下载是同一份贺卡。下载后用浏览器打开，音乐和动画都能离线播放。如果聊天软件里点不动，请先保存到设备再用浏览器打开。
+
+- **直接送人**　拆信后会播放约 27 秒的演出。结束后可以点树、拖动旋转、缩放、换灯光颜色或重播。
+- **想藏名字**　用下面的指令或脚本生成自己的版本，点树时才会显示名字。
+- **想找「一起看雪吧」**　[下载原版贺卡](https://github.com/haoabcde/starfall-tree/releases/download/v1.0.0/christmas.html)。
 
 ## 想把一个人的名字藏进去
 
@@ -42,4 +46,4 @@ python3 scripts/make.py examples/letter.json gift.html --art examples/letter.js
 
 把 `words` 换成要在点击后显示的文字，`auto` 保持为 `false`。想保留惊喜，记得别把名字提前写在信封、祝福或文件名里。
 
-[创作参考与字体说明](references/influences.md) · [Three.js](THREE-LICENSE.txt) · [封面花体 Great Vibes](GREAT-VIBES-OFL.txt)。网页内嵌龙藏手写体及其许可。音乐为本地合成的八音盒。
+[创作参考与字体说明](references/influences.md) · [Three.js](THREE-LICENSE.txt) · [封面花体 Great Vibes](GREAT-VIBES-OFL.txt)。网页内嵌龙藏手写体及其许可。成品开场配乐含松下優也《Mr. Broken Heart》片段，演出后切换为本地合成的八音盒。Skill 的拆信示例使用合成八音盒。
